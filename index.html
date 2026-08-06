@@ -3,151 +3,128 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ZeroDaOne</title>
-  <meta name="description" content="Building technology, for Africans, from Africa. A pan-African technology company." />
+  <title>ZeroDaOne — Building technology, for Africans, from Africa</title>
+  <meta name="description" content="ZERODAONE LTD is a Nigerian technology company based in Kano, building software products for African users. Products: MyProperties and Zaure." />
   <meta name="theme-color" content="#0a0a0b" />
+  <link rel="canonical" href="https://zerodaone.com/" />
   <meta property="og:title" content="ZeroDaOne" />
-  <meta property="og:description" content="Building technology, for Africans, from Africa." />
+  <meta property="og:description" content="Building technology, for Africans, from Africa. A Nigerian technology company based in Kano." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://zerodaone.com" />
+  <meta property="og:url" content="https://zerodaone.com/" />
+  <meta property="og:site_name" content="ZeroDaOne" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0b'/%3E%3Ctext x='50' y='62' text-anchor='middle' font-family='-apple-system,sans-serif' font-size='48' font-weight='600' fill='%23f4f4f5'%3E0%3C/text%3E%3C/svg%3E" />
-  <style>
-    :root {
-      --bg: #0a0a0b;
-      --fg: #f4f4f5;
-      --muted: #71717a;
-      --border: #1f1f23;
-      --accent: #84cc16;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { background: var(--bg); height: 100%; }
-
-    body {
-      background: var(--bg);
-      color: var(--fg);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      min-height: 100%;
-      display: flex;
-      flex-direction: column;
-      padding: 1.5rem;
-    }
-
-    main {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      max-width: 640px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    .wordmark {
-      font-size: 1.25rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      margin-bottom: 2rem;
-      font-family: ui-monospace, "SF Mono", Menlo, monospace;
-    }
-
-    h1 {
-      font-size: clamp(1.5rem, 4vw, 2rem);
-      font-weight: 500;
-      letter-spacing: -0.02em;
-      line-height: 1.25;
-      margin-bottom: 1.25rem;
-    }
-
-    p {
-      color: var(--muted);
-      max-width: 520px;
-      margin-bottom: 1rem;
-    }
-
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-family: ui-monospace, "SF Mono", Menlo, monospace;
-      font-size: 0.8125rem;
-      color: var(--muted);
-      margin-top: 2.5rem;
-      padding: 0.375rem 0.75rem 0.375rem 0.625rem;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-    }
-
-    .status::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
-      animation: pulse 2.5s ease-in-out infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 0.55; }
-      50%      { opacity: 1; }
-    }
-
-    footer {
-      max-width: 640px;
-      width: 100%;
-      margin: 2.5rem auto 0;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--border);
-      font-family: ui-monospace, "SF Mono", Menlo, monospace;
-      font-size: 0.75rem;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-
-    footer .footer-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.5rem;
-    }
-
-    footer a {
-      color: var(--fg);
-      text-decoration: none;
-      border-bottom: 1px solid var(--border);
-      transition: border-color 0.15s ease;
-    }
-
-    footer a:hover { border-bottom-color: var(--fg); }
-
-    @media (max-width: 480px) {
-      body { padding: 1.25rem 1rem; }
-      .wordmark { font-size: 1.125rem; margin-bottom: 1.5rem; }
-      footer { margin-top: 2rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
-  <main>
-    <div class="wordmark">ZeroDaOne</div>
-    <h1>Building technology, for Africans, from Africa.</h1>
-    <p>
-      A pan-African technology company.<br>
-      Multi-domain by design.<br>
-      Software, hardware, research, ventures.
-    </p>
-    <div class="status">site under construction</div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site">
+    <div class="shell">
+      <a class="wordmark" href="/">ZeroDaOne</a>
+      <nav class="site" aria-label="Primary">
+        <ul>
+          <li><a href="/zaure/">Zaure</a></li>
+          <li><a href="/myproperties/">MyProperties</a></li>
+          <li><a href="/company/">Company</a></li>
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell">
+      <h1 class="lede">Building technology, for Africans, from Africa.</h1>
+
+      <p>
+        ZERODAONE LTD is a Nigerian technology company based in Kano. We build software
+        products for the way people here actually live and do business &mdash; starting with
+        property and business messaging. Multi&#8209;domain by design: software, hardware,
+        research, ventures.
+      </p>
+
+      <p>
+        We are a small team. We ship products we would use ourselves, in a market most
+        companies build for second.
+      </p>
+
+      <h2>Products</h2>
+
+      <div class="cards two">
+        <div class="card">
+          <h3>MyProperties</h3>
+          <p class="kicker"><span class="status">live</span></p>
+          <p>
+            A real estate and services marketplace for Nigeria. Find property to rent, buy
+            or lease; hire vetted professionals for renovation, plumbing, electrical,
+            architecture and design work; order building materials; and deal with verified
+            partners. Payment in Naira.
+          </p>
+          <div class="card-foot">
+            <a href="/myproperties/">About MyProperties</a>
+            <a href="https://myproperties.ng" rel="noopener">myproperties.ng</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Zaure</h3>
+          <p class="kicker"><span class="status dim">in development</span></p>
+          <p>
+            Business messaging for Nigerian SMEs, built on the open Matrix protocol.
+            End&#8209;to&#8209;end encrypted by default, hosted in Nigeria, with bots, automations
+            and AI agents that run real business workflows inside the conversation. Coming to
+            iOS, Android and web.
+          </p>
+          <div class="card-foot">
+            <a href="/zaure/">About Zaure</a>
+          </div>
+        </div>
+      </div>
+
+      <h2>Also in development</h2>
+
+      <p>
+        We are in early development on compliance and regulatory infrastructure for African
+        regulated entities &mdash; verifiable evidence for data&#8209;protection and financial
+        supervision. There will be more to say when there is something to show.
+      </p>
+
+      <h2>Company</h2>
+
+      <dl class="meta">
+        <div><dt>Registered name</dt><dd>ZERODAONE LTD</dd></div>
+        <div><dt>Registration (RC)</dt><dd>9620327</dd></div>
+        <div><dt>Incorporated</dt><dd>17 June 2026, Nigeria (CAC)</dd></div>
+        <div><dt>Head office</dt><dd>Kano, Kano State, Nigeria</dd></div>
+        <div><dt>General enquiries</dt><dd><a href="mailto:contact@zerodaone.com">contact@zerodaone.com</a></dd></div>
+      </dl>
+
+      <p><a href="/company/">More about the company</a></p>
+    </div>
   </main>
-  <footer>
-    <div class="footer-row">
-      <div>&copy; 2026 ZeroDaOne Ltd &mdash; RC 9620327</div>
-      <a href="mailto:contact@zerodaone.com">contact@zerodaone.com</a>
+
+  <footer class="site">
+    <div class="shell">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/zaure/">Zaure</a></li>
+          <li><a href="/zaure/support/">Zaure support</a></li>
+          <li><a href="/myproperties/">MyProperties</a></li>
+          <li><a href="/company/">Company</a></li>
+          <li><a href="/careers/">Careers</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+        </ul>
+      </nav>
+      <p class="legal">
+        <span class="entity">ZERODAONE LTD</span> &mdash; RC 9620327. Incorporated in Nigeria, 17 June 2026.<br />
+        B85, Full Fledged Estate, Opposite Almukab City,<br />
+        Ring Road Western Bypass, Kano, Kano State 700104, Nigeria.<br />
+        &copy; 2026 ZERODAONE LTD. All rights reserved.
+      </p>
     </div>
   </footer>
 </body>
