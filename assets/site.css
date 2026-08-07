@@ -9,7 +9,13 @@
   --border: #1f1f23;
   --border-strong: #2e2e34;
   --accent: #84cc16;
-  --wrap: 46rem;
+  /* The rail: header, footer, section rules, cards, tables and data blocks
+     span this. Prose does NOT — it is capped at --measure so line length stays
+     readable however wide the viewport gets. */
+  --wrap: 70rem;
+  --gutter: 1.5rem;
+  --measure: 68ch;        /* body copy and lists */
+  --measure-head: 34ch;   /* headings, so they break rather than run */
   --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
@@ -76,7 +82,15 @@ button:focus-visible {
   width: 100%;
   max-width: var(--wrap);
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 var(--gutter);
+}
+
+/* Wider viewports get more air and a slightly larger base size, so the page
+   reads as composed rather than as a column stranded in the middle. */
+@media (min-width: 64rem) {
+  :root { --gutter: 2.75rem; }
+  body { font-size: 17px; }
+  main { padding-top: 4.5rem; }
 }
 
 /* ---------- header ---------- */
@@ -127,21 +141,14 @@ nav.site a[aria-current="page"] { color: var(--fg); border-bottom-color: var(--a
 
 main { flex: 1; padding: 3.5rem 0 4.5rem; }
 
-.lede {
-  font-size: clamp(1.375rem, 3.2vw, 1.875rem);
-  font-weight: 500;
-  letter-spacing: -0.021em;
-  line-height: 1.28;
-  margin-bottom: 1.5rem;
-  max-width: 34ch;
-}
-
+.lede,
 h1 {
-  font-size: clamp(1.375rem, 3.2vw, 1.875rem);
+  font-size: clamp(1.5rem, 3.2vw, 2.25rem);
   font-weight: 500;
-  letter-spacing: -0.021em;
-  line-height: 1.28;
+  letter-spacing: -0.022em;
+  line-height: 1.22;
   margin-bottom: 1.5rem;
+  max-width: var(--measure-head);
 }
 
 h2 {
@@ -161,7 +168,7 @@ h3 {
   margin: 2rem 0 0.5rem;
 }
 
-p { color: var(--muted); margin-bottom: 1.125rem; max-width: 68ch; }
+p { color: var(--muted); margin-bottom: 1.125rem; max-width: var(--measure); }
 p.tight { margin-bottom: 0.5rem; }
 p strong, li strong { color: var(--fg); font-weight: 600; }
 
@@ -177,7 +184,7 @@ main a:hover { border-bottom-color: var(--accent); }
 ul.list, ol.list {
   color: var(--muted);
   margin: 0 0 1.25rem 1.125rem;
-  max-width: 68ch;
+  max-width: var(--measure);
 }
 
 ul.list li, ol.list li { margin-bottom: 0.5rem; padding-left: 0.25rem; }
@@ -237,6 +244,10 @@ hr {
   .cards.two { grid-template-columns: 1fr 1fr; }
 }
 
+@media (min-width: 64rem) {
+  .cards { gap: 1.25rem; }
+}
+
 .card {
   background: var(--bg-raised);
   border: 1px solid var(--border);
@@ -270,6 +281,8 @@ dl.meta {
   font-size: 0.8125rem;
   margin: 1.5rem 0 1.75rem;
   border-top: 1px solid var(--border);
+  /* Short values, so a full-rail-width list would read as mostly empty. */
+  max-width: 52rem;
 }
 
 dl.meta > div {
@@ -289,7 +302,8 @@ dl.meta dd { color: var(--fg); margin: 0; }
 
 /* ---------- tables ---------- */
 
-.table-wrap { overflow-x: auto; margin: 1.25rem 0 1.75rem; }
+/* Tables earn more width than prose but less than the full rail. */
+.table-wrap { overflow-x: auto; margin: 1.25rem 0 1.75rem; max-width: 58rem; }
 
 table {
   border-collapse: collapse;
