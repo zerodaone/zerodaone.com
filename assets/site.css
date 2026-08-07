@@ -197,6 +197,70 @@ hr {
   margin: 2.5rem 0;
 }
 
+/* ---------- content column + sticky section nav ----------
+   Two columns on wide viewports: prose left (its own elements stay capped at
+   --measure, while tables and data lists use the full column), section nav
+   pinned right so the space beside the text is occupied rather than empty.
+   Below 64rem the nav is dropped and the prose takes the full width — a
+   duplicate list of links is noise on a phone. */
+
+.with-toc { display: grid; }
+
+.toc { display: none; }
+
+@media (min-width: 64rem) {
+  .with-toc {
+    grid-template-columns: minmax(0, 1fr) 14rem;
+    column-gap: 3.5rem;
+  }
+
+  .with-toc > .prose {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+  }
+
+  .toc {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
+    position: sticky;
+    top: 2.75rem;
+    max-height: calc(100vh - 5.5rem);
+    overflow-y: auto;
+    border-left: 1px solid var(--border);
+    padding-left: 1.125rem;
+  }
+}
+
+.toc-title {
+  font-family: var(--mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.875rem;
+}
+
+.toc ol {
+  list-style: none;
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.toc li { margin-bottom: 0.5rem; }
+
+.toc a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 0;
+  transition: color 0.15s ease;
+}
+
+.toc a:hover { color: var(--fg); border-bottom: 0; }
+
 /* ---------- eyebrow + status ---------- */
 
 .eyebrow {
