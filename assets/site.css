@@ -204,7 +204,8 @@ hr {
    Below 64rem the nav is dropped and the prose takes the full width — a
    duplicate list of links is noise on a phone. */
 
-.with-toc { display: grid; }
+/* minmax(0, ...) lets wide tables scroll in .table-wrap instead of widening the page. */
+.with-toc { display: grid; grid-template-columns: minmax(0, 1fr); }
 
 .toc { display: none; }
 
